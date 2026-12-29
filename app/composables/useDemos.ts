@@ -1,4 +1,8 @@
 const demos = [
+  { id: 'cursor-sprite', href: 'https://cursor.jannchie.com' },
+  { id: 'junrei', href: 'https://junrei.jannchie.com' },
+  { id: 'manga-filter', href: 'https://jannchie.github.io/manga-filter/' },
+  { id: 'jannchie-icons', href: 'https://icons.jannchie.com' },
   { id: 'my-home', href: 'https://home.jannchie.com' },
   { id: 'telemetry-hud', href: 'https://github.com/Jannchie/telemetry-hud' },
   { id: 'cartographer', href: 'https://jannchie.github.io/cartographer/' },
